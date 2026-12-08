@@ -13,4 +13,4 @@ on with it.
 
 Kalemeris is in active development. Follow along:
 
-[Website](https://kalemeris.com) · [Bluesky](https://bsky.app/profile/kalemeris.bsky.social) · [X](https://x.com/kalemerisapp)
+[Website](https://kalemeris.com) · [Bluesky](https://bsky.app/profile/kalemeris.com) · [X](https://x.com/kalemerisapp)
